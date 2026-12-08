@@ -1,0 +1,123 @@
+/* Moonhowl v2 docs theme — overrides TypeDoc default palette */
+
+/* ---------- Light scheme ---------- */
+:root {
+  --light-color-accent: #6d28d9;
+  --light-color-active-menu-item: #ede9fe;
+  --light-color-background: #f6f4ef;
+  --light-color-background-secondary: #efece4;
+  --light-color-background-active: #e7e5df;
+  --light-color-text: #292524;
+  --light-color-text-aside: #57534e;
+  --light-color-link: #6d28d9;
+  --light-color-comment-tag: #6d28d9;
+  --light-color-comment-tag-text: #ffffff;
+  --light-color-icon-background: #6d28d9;
+  --light-color-icon-text: #ffffff;
+  --light-color-focus-outline: #6d28d9;
+
+  /* kind colors */
+  --light-color-ts-class: #b45309;
+  --light-color-ts-interface: #0369a1;
+  --light-color-ts-enum: #0f766e;
+  --light-color-ts-function: #be185d;
+  --light-color-ts-method: #be185d;
+  --light-color-ts-property: #4d7c0f;
+  --light-color-ts-variable: #4d7c0f;
+  --light-color-ts-type-alias: #7c3aed;
+  --light-color-ts-module: #334155;
+  --light-color-ts-namespace: #334155;
+  --light-color-ts-project: #1c1917;
+  --light-color-ts-constructor: #b45309;
+}
+
+/* ---------- Dark scheme ---------- */
+:root[data-theme="dark"] {
+  --dark-color-accent: #a78bfa;
+  --dark-color-active-menu-item: #2e1065;
+  --dark-color-background: #12101a;
+  --dark-color-background-secondary: #1b1726;
+  --dark-color-background-active: #241d33;
+  --dark-color-text: #e7e5e4;
+  --dark-color-text-aside: #a8a29e;
+  --dark-color-link: #a78bfa;
+  --dark-color-comment-tag: #a78bfa;
+  --dark-color-comment-tag-text: #1c1917;
+  --dark-color-icon-background: #7c3aed;
+  --dark-color-icon-text: #ffffff;
+  --dark-color-focus-outline: #a78bfa;
+
+  --dark-color-ts-class: #fbbf24;
+  --dark-color-ts-interface: #38bdf8;
+  --dark-color-ts-enum: #2dd4bf;
+  --dark-color-ts-function: #f472b6;
+  --dark-color-ts-method: #f472b6;
+  --dark-color-ts-property: #a3e635;
+  --dark-color-ts-variable: #a3e635;
+  --dark-color-ts-type-alias: #c084fc;
+  --dark-color-ts-module: #cbd5e1;
+  --dark-color-ts-namespace: #cbd5e1;
+  --dark-color-ts-project: #fafaf9;
+  --dark-color-ts-constructor: #fbbf24;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --dark-color-accent: #a78bfa;
+    --dark-color-active-menu-item: #2e1065;
+    --dark-color-background: #12101a;
+    --dark-color-background-secondary: #1b1726;
+    --dark-color-background-active: #241d33;
+    --dark-color-text: #e7e5e4;
+    --dark-color-text-aside: #a8a29e;
+    --dark-color-link: #a78bfa;
+    --dark-color-comment-tag: #a78bfa;
+    --dark-color-comment-tag-text: #1c1917;
+    --dark-color-icon-background: #7c3aed;
+    --dark-color-icon-text: #ffffff;
+    --dark-color-focus-outline: #a78bfa;
+
+    --dark-color-ts-class: #fbbf24;
+    --dark-color-ts-interface: #38bdf8;
+    --dark-color-ts-enum: #2dd4bf;
+    --dark-color-ts-function: #f472b6;
+    --dark-color-ts-method: #f472b6;
+    --dark-color-ts-property: #a3e635;
+    --dark-color-ts-variable: #a3e635;
+    --dark-color-ts-type-alias: #c084fc;
+    --dark-color-ts-module: #cbd5e1;
+    --dark-color-ts-namespace: #cbd5e1;
+    --dark-color-ts-project: #fafaf9;
+    --dark-color-ts-constructor: #fbbf24;
+  }
+}
+
+/* ---------- Typography & chrome ---------- */
+body {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
+
+code,
+pre,
+.tsd-signature,
+.tsd-type-parameter,
+.tsd-type-parameter-list,
+.tsd-flag,
+kbd {
+  font-family: "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+}
+
+.tsd-page-title {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Sidebar accent rail */
+.col-sidebar {
+  border-right: 3px solid var(--color-accent);
+}
+
+/* Kind badges get a subtle ring */
+.tsd-kind-icon {
+  border-radius: 4px;
+}

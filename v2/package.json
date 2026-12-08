@@ -1,0 +1,16 @@
+{
+  "name": "moonhowl-v2",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Moonhowl \u2014 open-source multiplayer social-deduction game",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=server & npm run dev --workspace=client",
+    "build": "npm run build --workspace=server && npm run build --workspace=client",
+    "typecheck": "npm run typecheck --workspace=server && npm run typecheck --workspace=client",
+    "test": "npm run test --workspace=server"
+  }
+}

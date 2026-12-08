@@ -1,0 +1,16 @@
+# Legacy codebase — not committed (kept locally for reference only)
+legacy/
+
+node_modules
+
+# v2 build output and env files
+dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+
+coverage
+#Ignore notes
+TODO.txt
+.DS_Store

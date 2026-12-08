@@ -1,0 +1,13 @@
+{
+  "name": "moonhowl",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Open-source, online multiplayer social-deduction game.",
+  "scripts": {
+    "dev": "npm --prefix v2 run dev",
+    "build": "npm --prefix v2 run build",
+    "typecheck": "npm --prefix v2 run typecheck",
+    "test": "npm --prefix v2 run test",
+    "docs": "npm --prefix v2/server run docs"
+  }
+}

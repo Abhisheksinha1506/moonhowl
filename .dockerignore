@@ -1,0 +1,26 @@
+# Legacy codebase (kept for reference only)
+legacy
+
+# Dependencies and build output (any level)
+**/node_modules
+**/dist
+**/*.tsbuildinfo
+
+# Environment / secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# VCS / CI
+.git
+.github
+.gitignore
+.gitattributes
+.dockerignore
+Dockerfile
+.travis.yml
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
