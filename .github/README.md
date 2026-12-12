@@ -1,5 +1,7 @@
 # Moonhowl
 
+![Concept art: Townsfolk gather by lantern light beneath a vast moon; the shadow of the accused falls on the town hall as a wolf.](concept-art.svg)
+
 > The fully-featured online multiplayer mafia game.
 
 ## About:
