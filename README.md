@@ -2,6 +2,9 @@
 
 Open-source, online multiplayer social-deduction game (werewolf/mafia). Players join a lobby, pick hidden roles, and deduce who the mafia are through chat, votes, and night phases.
 
+
+![moonhowl Architecture](docs/architecture.svg)
+
 ## Repository layout
 
 The codebase lives in `v2/` — an npm-workspaces monorepo:
@@ -27,4 +30,3 @@ For accounts, set `DATABASE_URL` in `server/.env` to a Postgres database and run
 - **Classic** — full werewolf: day/night cycle, nominations, trials, executions, ~20 roles across town/mafia/neutral alignments
 - **OneDay** — single-night card-swap mode in the style of One Night Ultimate Werewolf
 - **Demo** — minimal example game mode
-
