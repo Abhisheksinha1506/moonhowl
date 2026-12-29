@@ -33,7 +33,7 @@ The codebase lives in `v2/` — an npm-workspaces monorepo:
 - **`v2/server/`** — Node.js + Express + Socket.IO v4 + TypeScript (strict, ESM) game server, PostgreSQL/Prisma for accounts
 - **`v2/client/`** — React 18 + Vite + TypeScript + Tailwind SPA
 
-See [`v2/README.md`](v2/README.md) for setup and commands.
+See [`v2/README.md`](v2/README.md) for detailed setup and commands.
 
 ## Quick start (v2)
 
@@ -44,7 +44,27 @@ cp server/.env.example server/.env   # set SESSION_SECRET at minimum
 npm run dev                          # client on :5173, server on :8081
 ```
 
-For accounts, set `DATABASE_URL` in `server/.env` to a Postgres database and run `cd server && npm run db:push`.
+For accounts, set `DATABASE_URL` in `server/.env` to a Postgres database and run `cd v2/server && npm run db:push`.
+
+### Root Scripts
+
+From the repository root (`package.json`), the following convenience scripts delegate to `v2/`:
+
+| Command | Description |
+| :--- | :--- |
+| `npm run dev` | Start both client and server in development mode |
+| `npm run build` | Build `v2` client and server |
+| `npm run typecheck` | Run TypeScript type checking across `v2` |
+| `npm run test` | Run the `v2` test suite |
+| `npm run docs` | Generate API documentation (`v2/server`) |
+
+### Docker
+
+A root [`Dockerfile`](Dockerfile) is included for containerized builds:
+
+```bash
+docker build -t moonhowl .
+```
 
 ## Game modes
 
