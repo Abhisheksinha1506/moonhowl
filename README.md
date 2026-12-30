@@ -2,29 +2,13 @@
 
 Open-source, online multiplayer social-deduction game (werewolf/mafia). Players join a lobby, pick hidden roles, and deduce who the mafia are through chat, votes, and night phases.
 
-![moonhowl Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
 ```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (TypeScript/CSS)"]
-        UI["package.json, Dockerfile"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["OneDayPlayer, Classic"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["PostgreSQL, Three.js"]
-        Audit["[AUDIT] All core CI/test/packaging checks present"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
+flowchart LR
+    Client["React client<br/>v2/client"] <-->|"Socket.IO: chat, votes, game state"| Server["Express game server<br/>v2/server"]
+    Client -->|"HTTP: accounts and sessions"| Server
+    Server --> Games["Game modes<br/>Classic, OneDay, Demo"]
+    Server -->|"optional: DATABASE_URL"| DB[("PostgreSQL<br/>users and sessions")]
 ```
-
-</details>
 
 ## Repository layout
 
